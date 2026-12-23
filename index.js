@@ -19,7 +19,7 @@ app.use(express.json());
 app.get('/', (req, res) => {
     res.send("Backend is Running Successfully")
 })
-
+require('dotenv').config()
 mongoose.connect(process.env.MONGODB_URL)
     .then(() => {
         console.log('Connected to MongoDB');
