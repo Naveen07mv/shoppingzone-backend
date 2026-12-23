@@ -53,3 +53,10 @@ app.get('/showproduct',async(req,res)=>{
     const data = await product.find()
     res.send(data)
 })
+
+
+const cors = require("cors");
+
+app.use(cors({
+    origin: "https://my-shopping-zone-frontend.vercel.app/"
+}));
