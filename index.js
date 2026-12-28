@@ -15,6 +15,7 @@ app.listen(process.env.PORT || 3000, () => {
 
 app.use(cors({
     origin: "https://new-shopping-zone-frontend.vercel.app"
+    
 }));
 app.use(express.json());
 
