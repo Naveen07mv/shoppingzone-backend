@@ -14,7 +14,9 @@ app.listen(process.env.PORT || 3000, () => {
 });
 
 app.use(cors({
-    origin: "https://shoppingzone-frontend-new.vercel.app"
+    origin: 'https://shoppingzone-frontend-new-k8l2.vercel.app',
+    methods: ['GET','POST','PUT','DELETE'],
+    credentials: true
 }));
 app.use(express.json());
 
